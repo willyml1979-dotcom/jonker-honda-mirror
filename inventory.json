@@ -1,7 +1,7 @@
 {
   "dealership": "Jonker Honda",
-  "generated_at": "2026-11-18T14:19:41",
-  "vehicle_count": 150,
+  "generated_at": "2026-12-10T00:49:23",
+  "vehicle_count": 142,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -17,14 +17,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2008 Toyota Yaris Sedan ",
-      "vin": "JTDBT923481277087",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/1ee96996a310.html",
-      "year": 2008,
-      "make": "Toyota",
-      "model": "Yaris Sedan",
+      "name": "2010 Mazda Mazda3 Sport GX",
+      "vin": "JM1BL1HF2A1166188",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/6c219f4a7eab.html",
+      "year": 2010,
+      "make": "Mazda",
+      "model": "Mazda3",
       "condition": "used",
-      "price": 6078.0,
+      "price": 7399.0,
       "price_currency": "CAD"
     },
     {
@@ -35,40 +35,18 @@
       "make": "Subaru",
       "model": "Outback",
       "condition": "used",
-      "price": 9378.0,
+      "price": 8499.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Honda Civic Sedan LX",
-      "vin": "2HGFB2F46EH029713",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/02354cf4c19c.html",
-      "year": 2014,
-      "make": "Honda",
-      "model": "Civic",
+      "name": "2013 Scion tC ",
+      "vin": "JTKJF5C77D3063652",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/7a55b93c7f9f.html",
+      "year": 2013,
+      "make": "Scion",
+      "model": "tC",
       "condition": "used",
-      "price": 14999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Honda Civic Coupe EX",
-      "vin": "2HGFG3B51FH002927",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/fbb68149f759.html",
-      "year": 2015,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 19999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Honda Civic Sedan EX",
-      "vin": "2HGFB2F52FH002857",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/2217dec38962.html",
-      "year": 2015,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 17399.0,
+      "price": 9999.0,
       "price_currency": "CAD"
     },
     {
@@ -83,25 +61,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Honda Civic Coupe EX-T",
-      "vin": "2HGFC3B49GH425310",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/4d873497cca3.html",
+      "name": "2016 Honda Odyssey LX",
+      "vin": "5FNRL5H25GB507926",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/73311f7c7b3b.html",
       "year": 2016,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Odyssey",
       "condition": "used",
-      "price": 17999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Honda Civic Hatchback LX",
-      "vin": "SHHFK7H27HU300651",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/508864708e87.html",
-      "year": 2017,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 13399.0,
+      "price": 18999.0,
       "price_currency": "CAD"
     },
     {
@@ -112,60 +79,27 @@
       "make": "Honda",
       "model": "Fit",
       "condition": "used",
-      "price": 20999.0,
+      "price": 20589.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Mazda CX-5 GT",
-      "vin": "JM3KFBDL0H0102974",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/9ab36601c3de.html",
+      "name": "2017 Nissan Rogue SL Platinum",
+      "vin": "5N1AT2MV4HC854332",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/d3c8d0442297.html",
       "year": 2017,
-      "make": "Mazda",
-      "model": "CX-5",
+      "make": "Nissan",
+      "model": "Rogue",
       "condition": "used",
-      "price": 18999.0,
+      "price": 14599.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Toyota Yaris Hatchback LE",
-      "vin": "VNKKTUD33JA099640",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/7b530303c929.html",
+      "name": "2018 Honda CR-V EX",
+      "vin": "2HKRW2H55JH116736",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/ca588337df32.html",
       "year": 2018,
-      "make": "Toyota",
-      "model": "Yaris Hatchback LE",
-      "condition": "used",
-      "price": 17399.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Mazda CX-5 Signature",
-      "vin": "JM3KFBEY0M0107256",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/cfb9908c2bef.html",
-      "year": 2021,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 29499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Honda Civic Sedan Touring",
-      "vin": "2HGFE1F98NH005930",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/8138623f5540.html",
-      "year": 2022,
       "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 26598.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Honda Civic Sedan Touring",
-      "vin": "2HGFE1F99NH003717",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/a84c86eafdd0.html",
-      "year": 2022,
-      "make": "Honda",
-      "model": "Civic",
+      "model": "CR-V",
       "condition": "used",
       "price": 26499.0,
       "price_currency": "CAD"
@@ -179,6 +113,17 @@
       "model": "CR-V",
       "condition": "used",
       "price": 33999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Honda CR-V Touring",
+      "vin": "2HKRW2H98NH201210",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/0112b8e71edc.html",
+      "year": 2022,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 29999.0,
       "price_currency": "CAD"
     },
     {
@@ -211,18 +156,29 @@
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 38999.0,
+      "price": 38589.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Honda Odyssey Touring",
-      "vin": "5FNRL6H8XPB500724",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/6ba6514d3db5.html",
+      "name": "2023 Honda CR-V Hybrid Touring",
+      "vin": "2HKRS6H96PH201132",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/36cb60e1d147.html",
       "year": 2023,
       "make": "Honda",
-      "model": "Odyssey",
+      "model": "CR-V",
       "condition": "used",
-      "price": 42499.0,
+      "price": 40499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Honda CR-V Sport",
+      "vin": "2HKRS4H58PH118142",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/300d0bef70d6.html",
+      "year": 2023,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 34399.0,
       "price_currency": "CAD"
     },
     {
@@ -237,14 +193,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Honda Civic Sedan EX",
-      "vin": "2HGFE2F34RH111573",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/8a818edbdc62.html",
-      "year": 2024,
-      "make": "Honda",
-      "model": "Civic",
+      "name": "2023 Volkswagen ID.4 Pro",
+      "vin": "1V2JNPE82PC019038",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/94a221c4babc.html",
+      "year": 2023,
+      "make": "Volkswagen",
+      "model": "ID.4",
       "condition": "used",
-      "price": 28999.0,
+      "price": 36999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Volkswagen Tiguan Comfortline",
+      "vin": "3VVMB7AX8PM097442",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/38cec55d5bce.html",
+      "year": 2023,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 25878.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Ford F-150 Raptor",
+      "vin": "1FTFW1RG6RFB84689",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/586995df64a0.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 99487.0,
       "price_currency": "CAD"
     },
     {
@@ -281,6 +259,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Honda CR-V Sport",
+      "vin": "2HKRS4H55RH116884",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/db022435c371.html",
+      "year": 2024,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 34999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Honda Odyssey Touring",
       "vin": "5FNRL6H83RB500020",
       "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/b40730da9301.html",
@@ -289,17 +278,6 @@
       "model": "Odyssey",
       "condition": "used",
       "price": 49399.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Honda Prologue Touring",
-      "vin": "3GPKHZRJ3RS503530",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/42080ea32444.html",
-      "year": 2024,
-      "make": "Honda",
-      "model": "Prologue",
-      "condition": "used",
-      "price": 42999.0,
       "price_currency": "CAD"
     },
     {
@@ -314,25 +292,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mitsubishi Outlander ",
-      "vin": "JA4J4VA89RZ601162",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/0256e5b4c21e.html",
-      "year": 2024,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "used",
-      "price": 34589.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Nissan Kicks S",
-      "vin": "3N1CP5BV4RL488466",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/5eec83c809ae.html",
+      "vin": "3N1CP5BV8RL568403",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/3d786abedc5b.html",
       "year": 2024,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 24999.0,
+      "price": 20399.0,
       "price_currency": "CAD"
     },
     {
@@ -343,7 +310,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 30399.0,
+      "price": 29999.0,
       "price_currency": "CAD"
     },
     {
@@ -354,18 +321,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 29399.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Versa S",
-      "vin": "3N1CN8DV0RL846487",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/4236c8999af6.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Versa",
-      "condition": "used",
-      "price": 18999.0,
+      "price": 28799.0,
       "price_currency": "CAD"
     },
     {
@@ -376,7 +332,18 @@
       "make": "Subaru",
       "model": "Crosstrek",
       "condition": "used",
-      "price": 29999.0,
+      "price": 29399.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chevrolet Trax ACTIV",
+      "vin": "KL77LKE26SC037919",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/d797a0b2edc4.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "condition": "used",
+      "price": 26999.0,
       "price_currency": "CAD"
     },
     {
@@ -387,84 +354,40 @@
       "make": "Honda",
       "model": "Civic Sedan Hybrid",
       "condition": "used",
-      "price": 31399.0,
+      "price": 30598.0,
       "price_currency": "CAD"
     },
     {
       "name": "2025 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F84SH011180",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/66c4ff793fb9.html",
+      "vin": "2HGFE4F87SH014963",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/424841f63e79.html",
       "year": 2025,
       "make": "Honda",
       "model": "Civic Hybrid",
       "condition": "used",
-      "price": 34589.0,
+      "price": 35799.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Honda Civic Sedan Sport",
-      "vin": "2HGFE2F50SH100853",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/a9f9c8cd6089.html",
+      "name": "2025 Honda CR-V Sport",
+      "vin": "2HKRS4H53SH117473",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/6cf52b34352e.html",
       "year": 2025,
       "make": "Honda",
-      "model": "Civic",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 36099.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Trax 2RS",
+      "vin": "KL77LJE29TC109269",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/0c18f8112558.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trax",
       "condition": "used",
       "price": 29399.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H79SH212357",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/beb2a9542ca4.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 40999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H78SH204136",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/7bd05e5bba69.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 43499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H7XSH213856",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/0d11b4de8621.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 43499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mitsubishi Outlander SEL",
-      "vin": "JA4J4VA82SZ619590",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/2a8e1c8386ce.html",
-      "year": 2025,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "used",
-      "price": 38499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Civic Sedan Hybrid Sport",
-      "vin": "2HGFE4F82TH000714",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/c07d6b821ad0.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "used",
-      "price": 35399.0,
       "price_currency": "CAD"
     },
     {
@@ -490,6 +413,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Honda Civic Sedan LX",
+      "vin": "2HGFE2F26TH109838",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/70f142768cb4.html",
+      "year": 2026,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 29399.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Honda CR-V Hybrid Sport",
       "vin": "2HKRS6H55TH206975",
       "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/69de0be816d4.html",
@@ -497,7 +431,7 @@
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 45999.0,
+      "price": 45499.0,
       "price_currency": "CAD"
     },
     {
@@ -508,7 +442,7 @@
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 45999.0,
+      "price": 45589.0,
       "price_currency": "CAD"
     },
     {
@@ -519,18 +453,7 @@
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 45999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid Touring",
-      "vin": "2HKRS6H90TH245556",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/99001cc3ae3f.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 50999.0,
+      "price": 45499.0,
       "price_currency": "CAD"
     },
     {
@@ -541,7 +464,7 @@
       "make": "Honda",
       "model": "HR-V",
       "condition": "used",
-      "price": 36999.0,
+      "price": 36199.0,
       "price_currency": "CAD"
     },
     {
@@ -850,17 +773,6 @@
       "model": "Ridgeline",
       "condition": "new",
       "price": 60150.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Seltos EX",
-      "vin": "KNDEUCAA1T7875425",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/ad7fa99a9ea1.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "used",
-      "price": 28999.0,
       "price_currency": "CAD"
     },
     {
