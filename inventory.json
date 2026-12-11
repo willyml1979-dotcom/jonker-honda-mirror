@@ -1,7 +1,7 @@
 {
   "dealership": "Jonker Honda",
-  "generated_at": "2026-12-10T01:05:42",
-  "vehicle_count": 156,
+  "generated_at": "2026-12-10T23:46:06",
+  "vehicle_count": 157,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -57,7 +57,7 @@
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 11999.0,
+      "price": 11499.0,
       "price_currency": "CAD"
     },
     {
@@ -134,7 +134,7 @@
       "make": "Honda",
       "model": "Odyssey",
       "condition": "used",
-      "price": 43999.0,
+      "price": 42599.0,
       "price_currency": "CAD"
     },
     {
@@ -145,7 +145,7 @@
       "make": "Nissan",
       "model": "Altima",
       "condition": "used",
-      "price": 24499.0,
+      "price": 23999.0,
       "price_currency": "CAD"
     },
     {
@@ -233,7 +233,7 @@
       "make": "Honda",
       "model": "Civic",
       "condition": "used",
-      "price": 32231.0,
+      "price": 31598.0,
       "price_currency": "CAD"
     },
     {
@@ -277,7 +277,7 @@
       "make": "Honda",
       "model": "Odyssey",
       "condition": "used",
-      "price": 49399.0,
+      "price": 48799.0,
       "price_currency": "CAD"
     },
     {
@@ -288,7 +288,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 37399.0,
+      "price": 36799.0,
       "price_currency": "CAD"
     },
     {
@@ -696,6 +696,17 @@
       "model": "Ridgeline",
       "condition": "new",
       "price": 60150.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Nissan Rogue Rock Creek",
+      "vin": "JN8BT3BB3TW383549",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/used/ee83a90e3bcb.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 36999.0,
       "price_currency": "CAD"
     },
     {
