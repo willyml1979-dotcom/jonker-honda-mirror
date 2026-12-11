@@ -1,7 +1,7 @@
 {
   "dealership": "Jonker Honda",
-  "generated_at": "2026-12-10T23:46:06",
-  "vehicle_count": 157,
+  "generated_at": "2026-12-11T00:12:32",
+  "vehicle_count": 156,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -790,17 +790,6 @@
       "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
       "vin": "2HGFE4F94VH001987",
       "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/new/da182ecf7e3b.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "new",
-      "price": 41915.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F96VH001988",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/new/0bb290c70e8c.html",
       "year": 2027,
       "make": "Honda",
       "model": "Civic Hybrid",
@@ -1635,17 +1624,6 @@
     },
     {
       "name": "2027 Honda HR-V Sport",
-      "vin": "3CZRZ2H56VM108419",
-      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/new/4a8c0cf18e78.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 40135.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda HR-V Sport",
       "vin": "3CZRZ2H57VM108459",
       "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/new/a311cabcc327.html",
       "year": 2027,
@@ -1697,6 +1675,17 @@
       "model": "HR-V",
       "condition": "new",
       "price": 36935.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda HR-V Sport",
+      "vin": "3CZRZ2H57VM107621",
+      "url": "https://willyml1979-dotcom.github.io/jonker-honda-mirror/new/3f69c4bbc026.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "new",
+      "price": 40235.0,
       "price_currency": "CAD"
     },
     {
